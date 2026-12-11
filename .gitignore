@@ -1,0 +1,46 @@
+# Environment & secret files
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+client_secret*.json
+credentials*.json
+*service-account*.json
+
+# Node / Frontend
+**/node_modules/
+**/dist/
+**/.vite/
+*.local
+
+# Python / AI Service
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/.pytest_cache/
+
+# Java / Maven / Spring Boot
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs, IDE & OS files
+*.log
+hs_err_pid*
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
