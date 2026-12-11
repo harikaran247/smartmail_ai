@@ -123,11 +123,6 @@ cd frontend; npm run build
 
 ---
 
-## Screenshots
-
-- `[Placeholder]` Login & **Continue with Google**
-- `[Placeholder]` Synchronized Gmail Inbox & AI Dashboard
-- `[Placeholder]` Email Detail Drawer (HTML view, attachments, AI summary & reply draft)
 
 ## Future Enhancements
 
